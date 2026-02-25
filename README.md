@@ -1,2 +1,4 @@
 # goit-markup-hw-01
-my first homework
+
+my second homework
+now it with css
